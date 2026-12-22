@@ -1,0 +1,12 @@
+admin
+msfadmin
+user
+service
+root
+guest
+test
+dvwa
+gordonb
+pablo
+smithy
+1337

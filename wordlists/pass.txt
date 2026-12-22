@@ -1,0 +1,12 @@
+123456
+password
+admin
+msfadmin
+user
+letmein
+abc123
+charley
+qwerty
+12345678
+root
+toor
